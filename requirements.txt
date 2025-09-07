@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-anthropic
+langchain-openai
+simple-salesforce
+python-dotenv
